@@ -1,0 +1,117 @@
+{
+  "menus": [
+    {
+      "id": 5,
+      "name": "Es Kopi Susu Premium",
+      "category": "drinks",
+      "calories": 190,
+      "price": 30000,
+      "ingredients": [
+        "coffee",
+        "milk",
+        "ice",
+        "condensed_milk"
+      ],
+      "description": "Premium recipe",
+      "created_at": "2025-11-27T15:40:37.669Z",
+      "updated_at": "2025-11-27T15:47:58.596Z"
+    },
+    {
+      "id": 6,
+      "name": "Es Kopi Susu",
+      "category": "drinks",
+      "calories": 180,
+      "price": 25000,
+      "ingredients": [
+        "coffee",
+        "milk",
+        "ice",
+        "sugar"
+      ],
+      "description": "Classic iced coffee with milk",
+      "created_at": "2025-11-27T15:45:07.344Z",
+      "updated_at": "2025-11-27T15:45:07.344Z"
+    },
+    {
+      "id": 7,
+      "name": "Es Kopi Susu",
+      "category": "drinks",
+      "calories": 180,
+      "price": 25000,
+      "ingredients": [
+        "coffee",
+        "milk",
+        "ice",
+        "sugar"
+      ],
+      "description": "Classic iced coffee with milk",
+      "created_at": "2025-11-27T15:45:41.097Z",
+      "updated_at": "2025-11-27T15:45:41.097Z"
+    },
+    {
+      "id": 8,
+      "name": "Es Kopi Susu",
+      "category": "drinks",
+      "calories": 180,
+      "price": 25000,
+      "ingredients": [
+        "coffee",
+        "milk",
+        "ice",
+        "sugar"
+      ],
+      "description": "Classic iced coffee with milk",
+      "created_at": "2025-11-27T15:46:29.631Z",
+      "updated_at": "2025-11-27T15:46:29.632Z"
+    },
+    {
+      "id": 9,
+      "name": "Es Kopi Susu",
+      "category": "drinks",
+      "calories": 180,
+      "price": 25000,
+      "ingredients": [
+        "coffee",
+        "milk",
+        "ice",
+        "sugar"
+      ],
+      "description": "Classic iced coffee with milk",
+      "created_at": "2025-11-27T15:47:02.293Z",
+      "updated_at": "2025-11-27T15:47:02.294Z"
+    },
+    {
+      "id": 10,
+      "name": "Es Kopi Susu",
+      "category": "drinks",
+      "calories": 180,
+      "price": 25000,
+      "ingredients": [
+        "coffee",
+        "milk",
+        "ice",
+        "sugar"
+      ],
+      "description": "Classic iced coffee with milk",
+      "created_at": "2025-11-27T15:47:25.844Z",
+      "updated_at": "2025-11-27T15:47:25.845Z"
+    },
+    {
+      "id": 11,
+      "name": "Es Kopi Susu",
+      "category": "drinks",
+      "calories": 180,
+      "price": 25000,
+      "ingredients": [
+        "coffee",
+        "milk",
+        "ice",
+        "sugar"
+      ],
+      "description": "Classic iced coffee with milk",
+      "created_at": "2025-11-27T15:47:58.205Z",
+      "updated_at": "2025-11-27T15:47:58.206Z"
+    }
+  ],
+  "nextId": 12
+}
