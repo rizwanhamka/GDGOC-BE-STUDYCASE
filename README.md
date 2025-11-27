@@ -1,6 +1,5 @@
-# 🍽️ Menu REST API – GDGoC Backend Study Case
-REST API sederhana berbasis **Express.js** untuk mengelola data menu makanan & minuman.  
-API ini menggunakan pendekatan **stateless**, sehingga setiap request akan diproses menggunakan database default yang tidak berubah.
+# GDGoC Backend Study Case
+REST API sederhana berbasis **Express.js** 
 
 Project ini dibuat untuk keperluan **pengujian Postman**, sehingga aman dijalankan dalam urutan apapun (randomized test).
 
